@@ -1,0 +1,5 @@
+load STM32L552ZETxQ
+project name STM32CubeMX
+project toolchain "MDK-ARM V5"
+project path "D:\dev\STM32_Labs\WIC3003_Project\STM32CubeMX\Target_1"
+SetCopyLibrary "copy only"

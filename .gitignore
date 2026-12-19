@@ -1,0 +1,11 @@
+Objects/
+Listings/
+*.uvguix.*
+*.bak
+*.dep
+*.cbuild-gen*
+STM32CubeMX/Target_1/STM32CubeMX/Drivers/CMSIS/DSP/
+STM32CubeMX/Target_1/STM32CubeMX/Drivers/CMSIS/NN/
+STM32CubeMX/Target_1/STM32CubeMX/Drivers/CMSIS/RTOS/
+STM32CubeMX/Target_1/STM32CubeMX/Drivers/CMSIS/RTOS2/
+STM32CubeMX/Target_1/STM32CubeMX/Drivers/CMSIS/docs/
